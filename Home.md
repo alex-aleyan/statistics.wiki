@@ -1,6 +1,7 @@
 Welcome to the statistics wiki!
 
-Eric Weber  • 3rd+
+All Q/A are from [Eric Weber](https://www.linkedin.com/posts/eric-weber-060397b7_data-datascience-statistics-activity-6690747775702888448-9Pnq)'s post.
+
 What does "prepare for statistics" mean for an interview? I asked 6 experienced data scientists and combined my own experience:
 
 1. Know what a p-value is and its limitations in decisions.
